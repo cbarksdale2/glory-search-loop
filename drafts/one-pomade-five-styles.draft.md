@@ -1,77 +1,72 @@
 TITLE: One Pomade Paste, Five Styles for Textured Hair
-META: Discover how one jar of Pomade Paste lays waves, defines curls, cleans beard lines, holds slick‑backs and secures buns — all with no grease or flakes.
-DEFINITION: Pomade Paste is a whipped, light paste that melts in your hands to give hold and shine without grease or flakes. It works on waves, curls, beards, slick‑backs and buns, washing out clean and building hold as you layer it.
-QUICK ANSWER: One jar of Pomade Paste handles five classic looks — waves, curls, beard lines, slick‑backs and buns — delivering hold and shine with a clean finish.
-BEST FOR: Anyone with textured hair who wants a single product for daily styling and a simple routine.
+META: Discover how Glory Pomade Paste shapes waves, curls, beards, slick‑backs and buns with clean hold and shine for every texture and routine.
+DEFINITION: Pomade Paste is a whipped, light paste that melts in your hands and gives hold and shine with no grease or flakes. It lays waves, defines curls, keeps a beard line clean, and holds a slick‑back or bun. It washes out clean and works at every stage from fresh cut to deep wolfing.
+QUICK ANSWER: One jar of Pomade Paste gives you five distinct looks — waves, curls, beard definition, slick‑backs, and buns — with clean hold and shine.
+BEST FOR: This guide is for anyone with textured hair who wants a single product to style waves, curls, beards, slick‑backs, and buns.
 
-## What makes Pomade Paste work for waves?
-The paste lays waves down with a smooth, lasting hold.  
-- Scoop a dime‑sized amount and warm it between your palms.  
-- Work it in from root to tip.  
-- Brush through with a curved boar‑bristle brush to set the pattern.  
-- Add a little more if you need extra hold, building gradually.  
-The result is a defined wave pattern that stays in place all day.
+## How do I use Pomade Paste for waves?
+Start with a dime‑sized scoop of [Pomade Paste](https://glorybyus.com/products/pomade-paste) and warm it between your palms. Work it in from root to tip, then brush through with the curved boar‑bristle brush to lay your pattern.  
+- Scoop a small amount.  
+- Warm until it melts.  
+- Apply from crown outward.  
+- Brush in long, steady strokes.  
+- Tie your durag to lock in the wave overnight.
 
-## How does Pomade Paste define curls?
-The same light paste separates and shapes each curl without weighing it down.  
-- Warm a small amount in your hands.  
-- Finger‑style the product through damp or dry curls.  
-- Let the curls air‑dry or diffuse for added definition.  
-- Re‑apply a touch more for tighter coils.  
-Curls stay hydrated, shiny, and frizz‑free.
+## How do I define curls with Pomade Paste?
+Take a pea‑sized amount, melt it in your hands, and finger‑style each curl from root to tip. The shea butter and aloe vera add moisture without weight, while beeswax and soy wax give flexible hold.  
+1. Warm product between fingertips.  
+2. Rake through damp curls.  
+3. Twist or scrunch for definition.  
+4. Let air dry or diffuse.  
+5. Refresh with a light mist if needed.
 
-## Can Pomade Paste keep a beard line clean?
-Yes — the paste smooths stray hairs and holds a sharp beard edge.  
-- Apply a pea‑sized amount to fingertips.  
-- Work it into the beard from root to tip.  
-- Shape the line with your fingers or a brush.  
-- The hold lasts through the day without stiffness.  
-For more on beard styling, see [Why is Pomade Paste good for beards?](https://glorybyus.com/blogs/the-process/why-is-pomade-paste-good-for-beards)
+## How do I keep my beard line clean with Pomade Paste?
+Apply a tiny dab to your fingertips, smooth it along the jawline and cheek edges, then brush with the curved brush to lay every strand down. The avocado oil adds natural shine, and the lemongrass essential oil leaves a fresh scent. For more beard tips, see [Why is Pomade Paste good for beards?](https://glorybyus.com/blogs/the-process/why-is-pomade-paste-good-for-beards).  
+- Use a minimal amount.  
+- Work from center outward.  
+- Brush to distribute evenly.  
+- Reapply after washing if needed.
 
-## What’s the best way to style a slick‑back with Pomade Paste?
-A slick‑back needs a firm, glossy finish that the paste provides.  
-- Start with damp hair for easier distribution.  
-- Warm a generous scoop between palms.  
-- Comb the product back from the hairline to the crown.  
-- Use a brush to smooth any flyaways.  
-- Add a second layer for extra shine if desired.  
-The style stays sleek from morning to night.
+## How do I create a slick‑back with Pomade Paste?
+Warm a generous scoop, spread it evenly from forehead to nape, then comb back with a wide‑tooth comb or your fingers. The emulsifying wax and stearic acid give a firm, glossy finish that holds all day.  
+1. Melt a larger portion.  
+2. Coat hair thoroughly.  
+3. Comb straight back.  
+4. Press down edges for a sharp line.  
+5. Set with a light mist of water if needed.
 
-## How do you use Pomade Paste for a secure bun?
-The paste gives enough grip to hold a bun without crunch.  
-- Gather hair into a high or low ponytail.  
-- Warm a small amount and smooth it over the tail.  
-- Twist the tail into a bun and secure with pins.  
-- Lightly brush the surface for a polished look.  
-- The hold remains flexible, so the bun moves naturally.
+## How do I hold a bun with Pomade Paste?
+After gathering hair into a high or low bun, smooth a thin layer over the base and any flyaways. The vegetable glycerin and vitamin E keep the hair supple while the hold keeps the bun secure through movement.  
+- Form your bun.  
+- Lightly coat the perimeter.  
+- Tuck loose ends.  
+- Secure with pins or a band.  
+- Finish with a durag for extra compression.
 
-## How do you build hold without grease or flakes?
-The whipped texture melts cleanly, leaving no residue.  
-1. Start with a dime‑sized scoop.  
-2. Warm fully in your hands until it turns translucent.  
-3. Apply evenly from roots to ends.  
-4. Style as needed — brush, finger‑comb, or smooth.  
-5. If more hold is wanted, repeat with a second thin layer.  
-Each layer adds control while the finish stays matte‑shine and flake‑free.
+## What makes Pomade Paste work across all five styles?
+The blend of moisture‑rich butters, lightweight oils, and dual waxes creates a versatile matrix that adapts to each technique. Below is a quick comparison of the key action for each look.
+
+| Style | Key Action |
+|-------|------------|
+| Waves | Brush‑lay with durag lock‑in |
+| Curls | Finger‑style for definition |
+| Beard | Smooth line, brush to lay |
+| Slick‑back | Comb‑back for glossy hold |
+| Bun | Light coat to tame flyaways |
 
 ## Frequently asked questions
+### Does Pomade Paste leave residue?
+No. The formula washes out clean with water and shampoo, leaving no buildup on hair or beard.
+
+### Can I use Pomade Paste on a fresh cut?
+Yes. It is gentle enough for a fresh fade and provides hold without pulling on new growth.
+
+### How much Pomade Paste should I use?
+Start with a dime‑sized amount for waves and slick‑backs, a pea‑sized amount for curls and beards, and a thin layer for buns. Add more only if needed.
+
 ### Does Pomade Paste wash out easily?
-Yes, the formula rinses clean with water, leaving no buildup on hair or beard.
-
-### Is the product suitable for all wave stages?
-It works on fresh cuts, early waves, and deep wolfing phases alike.
-
-### What ingredients give the hold and shine?
-Shea butter and aloe vera provide moisture, avocado oil adds natural shine, and beeswax with soy wax create the hold.
-
-### Can I use it on coils as well as curls?
-Absolutely — finger‑style the paste through coils for definition and hold.
-
-### How much should I use for a first try?
-Begin with a dime‑sized amount; you can always add more to build the hold you want.
-
-### Where can I get the Pomade Paste?
-You can purchase it directly from the Glory By Us shop: [Pomade Paste](https://glorybyus.com/products/pomade-paste)
+Yes. It rinses out completely with the Rosemary Myrrh Shampoo & Body Bar followed by the Hydrating Peppermint Conditioner.
 
 SOURCES:
 - https://glorybyus.com/products/pomade-paste
+- https://glorybyus.com/blogs/the-process/why-is-pomade-paste-good-for-beards
