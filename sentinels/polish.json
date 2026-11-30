@@ -1,8 +1,8 @@
 {
  "job": "polish",
  "status": "ok",
- "census": "polished one-pomade-five-styles (1292 words) from the 2026-11-22 redraft, re-checked against facts.json and brand.json (0 banned/never-say/other-brand hits, 6 H2s, 6 FAQs 49-54 words). Added a listed-only ingredients FAQ. WARNING: no picks/2026-W48.json exists. Sunday's pick was filed as picks/2026-W47.json, so today's Monday publish (ISO 2026-W48) will most likely stop with NO_PICK for the third week running. The Sunday pick/draft jobs and the Monday publish disagree on the ISO week; this needs a code fix on main.",
- "local_date": "2026-11-23",
- "week": "2026-W48",
- "finished": "2026-11-23T05:08:20-05:00"
+ "census": "polished one-pomade-five-styles (1288 words) from the 2026-11-29 redraft, re-checked against facts.json and brand.json (0 banned/never-say/other-brand hits, 6 H2s, 6 FAQs 49-54 words). Redraft's ingredient-power lines and 'new growth' wording dropped; beard H2 reworded to 'Can you use pomade on your beard?' to match this week's top queries. Strengthen queue empty. WARNING: Sunday's pick was filed as picks/2026-W48.json but today is ISO 2026-W49, so the Monday publish will most likely stop with NO_PICK for the fourth week running. pick.py/draft.py run Sunday evening and publish.py runs Monday, all using iso_week(); this needs a code fix on main.",
+ "local_date": "2026-11-30",
+ "week": "2026-W49",
+ "finished": "2026-11-30T05:08:25-05:00"
 }

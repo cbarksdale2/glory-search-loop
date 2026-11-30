@@ -9,8 +9,6 @@ Yes. The same jar handles waves, curls, beards, slick-backs and buns, because th
 
 [Pomade Paste](https://glorybyus.com/products/pomade-paste) is a whipped, light paste. It melts in your hands, gives you hold and shine, and leaves no grease and no flakes. At the end of the day it washes out clean. Glory sums it up in four words: one jar, every texture.
 
-Learn one amount and one motion, then pick the finish for the day.
-
 ## How do you lay waves down with Pomade Paste?
 Work the paste in, then brush it through. Waves are about pattern, and pattern comes from consistent brushing.
 
@@ -32,14 +30,14 @@ Finger-style it instead of brushing. Curls and coils want definition, not a flat
 - Twist or rake each section with your fingers to shape it.
 - Need more hold? Add a little more and build from there.
 
-## How do you keep a beard line clean?
-Smooth it down, then brush it in. A beard looks sharp when every stray hair sits flat along the cheek and jaw.
+## Can you use pomade on your beard?
+Yes. With Pomade Paste you smooth it down, then brush it in. A beard looks sharp when every stray hair sits flat along the cheek and jaw.
 
 1. Warm a small amount in your palms.
 2. Smooth it down through the beard, following the direction the hair lies.
 3. Brush with steady strokes to lay every strand down.
 
-The curve on the brush follows your jaw as well as your head, so it does double duty. Because the paste washes out clean, a beard routine stays simple: style in the morning, rinse at night. For a deeper look at beards, read [why Pomade Paste is good for beards](https://glorybyus.com/blogs/the-process/why-is-pomade-paste-good-for-beards).
+The curve on the brush follows your jaw as well as your head, so it does double duty. Work from the center outward. Because the paste washes out clean, a beard routine stays simple: style in the morning, rinse at night. For a deeper look at beards, read [why Pomade Paste is good for beards](https://glorybyus.com/blogs/the-process/why-is-pomade-paste-good-for-beards).
 
 ## How do you hold a slick-back or a bun?
 Smooth it down and set the shape. The page puts it plainly: smooth it down for a beard, slick-back or bun.
