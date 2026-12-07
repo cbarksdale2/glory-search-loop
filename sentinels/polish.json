@@ -1,8 +1,8 @@
 {
  "job": "polish",
  "status": "ok",
- "census": "polished one-pomade-five-styles (1288 words) from the 2026-11-29 redraft, re-checked against facts.json and brand.json (0 banned/never-say/other-brand hits, 6 H2s, 6 FAQs 49-54 words). Redraft's ingredient-power lines and 'new growth' wording dropped; beard H2 reworded to 'Can you use pomade on your beard?' to match this week's top queries. Strengthen queue empty. WARNING: Sunday's pick was filed as picks/2026-W48.json but today is ISO 2026-W49, so the Monday publish will most likely stop with NO_PICK for the fourth week running. pick.py/draft.py run Sunday evening and publish.py runs Monday, all using iso_week(); this needs a code fix on main.",
- "local_date": "2026-11-30",
- "week": "2026-W49",
- "finished": "2026-11-30T05:08:25-05:00"
+ "census": "polished one-pomade-five-styles (1288 words): Sunday 2026-12-06 re-picked the same slug and no new draft was written (draft unchanged since 2026-11-29), so last week's polished.md stands. Re-checked today against brand.json and facts.json: 0 banned/never-say/other-brand hits, 6 H2s, 6 FAQs, ingredients listed with no powers, links to the pick's products and the one live post (why-is-pomade-paste-good-for-beards). Strengthen queue empty. Heartbeat ok (latest report 2026-W49, 7 days old; tick enabled). WARNING: the pick was filed as picks/2026-W49.json but today is ISO 2026-W50, so the Monday publish will most likely stop with NO_PICK for the fifth week running. Main has had no commits since 2026-11-02; the Sunday/Monday iso_week() mismatch still needs a code fix on main.",
+ "local_date": "2026-12-07",
+ "week": "2026-W50",
+ "finished": "2026-12-07T05:07:52-05:00"
 }
