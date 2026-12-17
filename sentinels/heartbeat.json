@@ -1,8 +1,8 @@
 {
- "census": "heartbeat: newest report 8.6 days old; RED issue open",
- "finished": "2026-12-16T07:51:33.513200-05:00",
+ "census": "heartbeat: newest report 9.7 days old; RED issue open",
+ "finished": "2026-12-17T11:53:23.810697-05:00",
  "job": "heartbeat",
- "local_date": "2026-12-16",
+ "local_date": "2026-12-17",
  "status": "ok",
  "week": "2026-W51"
 }
