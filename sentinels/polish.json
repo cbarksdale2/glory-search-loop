@@ -1,8 +1,8 @@
 {
  "job": "polish",
  "status": "NO_DRAFT",
- "census": "no pick for 2026-W51: the Sunday 2026-12-13 pick and draft never ran (last tick on loop-data was 13:22 ET; picks/ and claims/ stop at 2026-W49; draft.json last ran 2026-11-29), so there is no new draft to polish. Strengthen queue: rewrote why-is-pomade-paste-good-for-beards into drafts/why-is-pomade-paste-good-for-beards.strengthen.md (1298 words incl. labels, 7 question H2s, 5 FAQs at 51-53 words) against current FACTS, dropping lines no longer on the product page ('invisible hold', 'spongy', 'waking up the botanicals', durag 'protect'), adding fan-out questions (can you use pomade on your beard, hair vs beard pomade, how to put pomade in your beard) and links to all 6 routine products; 0 banned/never-say/other-brand hits; no other live post to link. Heartbeat ok (latest report 2026-W50, 7 days old; tick enabled, ran 08:13Z today). Monday publish will stop NO_PICK for the sixth week running.",
- "local_date": "2026-12-14",
- "week": "2026-W51",
- "finished": "2026-12-14T05:08:24-05:00"
+ "census": "no pick for 2026-W52 (picks/2026-W52.json missing); the Sunday 2026-12-20 pick was filed as 2026-W51 (same slug one-pomade-five-styles, iso_week mismatch on main still unfixed) and the Sunday draft stopped DRAFT_DID_NOT_COMPLETE (free models returned 400/429), so there is no new draft to polish. Existing drafts/one-pomade-five-styles.polished.md and drafts/why-is-pomade-paste-good-for-beards.strengthen.md re-checked: 0 banned/never-say hits. Strengthen queue already handled 2026-W51, not repeated. Heartbeat: newest report 2026-W50 (2026-12-07, ~13.5 days old); loop-down issue #8 already open, so no new issue; tick.yml active and running (last success 09:34Z today). Monday publish will likely stop NO_PICK again.",
+ "local_date": "2026-12-21",
+ "week": "2026-W52",
+ "finished": "2026-12-21T05:07:46-05:00"
 }
