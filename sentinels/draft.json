@@ -1,9 +1,9 @@
 {
- "census": "NAMED STOP [DRAFT_DID_NOT_COMPLETE] no free model finished the draft: nvidia/nemotron-3-ultra-550b-a55b:free: HTTP 400: {\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-43 | google/gemma-4-31b-it:free: NAMED STOP [COULD_NOT_VERIFY] openrouter.ai did not answer (HTTP 429); the next run retries | nvidia/nemotron-3.5-super-vl:free: no completion line | google/gemma-4-26b-a4b-it:free: NAMED STOP [COULD_NOT_VERIFY] openrouter.ai did not answer (HTTP 429); the next run retries | prime-intellect/intellect-4:free: no completion line | scaledown/toolcall-fast:free",
+ "census": "NAMED STOP [DRAFT_DID_NOT_COMPLETE] no free model finished the draft: nvidia/nemotron-3-ultra-550b-a55b:free: HTTP 404: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5 | google/gemma-4-31b-it:free: NAMED STOP [COULD_NOT_VERIFY] openrouter.ai did not answer (HTTP 429); the next run retries | nvidia/nemotron-3.5-super-vl:free: no completion line | google/gemma-4-26b-a4b-it:free: NAMED STOP [COULD_NOT_VERIFY] openrouter.ai did not answer (HTTP 429); the next run retries | prime-intellect/intellect-4:free: NAMED STOP [COULD_NOT_VERIFY] openrouter.ai did n",
  "exit": 9,
- "finished": "2026-12-20T21:40:00.370586-05:00",
+ "finished": "2026-12-27T22:27:12.692059-05:00",
  "job": "draft",
- "local_date": "2026-12-20",
+ "local_date": "2026-12-27",
  "status": "DRAFT_DID_NOT_COMPLETE",
- "week": "2026-W51"
+ "week": "2026-W52"
 }
