@@ -1,8 +1,8 @@
 {
- "census": "collected 5/5 sources: 127 search queries, 1 live posts, 6 pages crawled",
- "finished": "2026-12-27T08:54:41.432827-05:00",
+ "census": "collected 5/5 sources: 131 search queries, 1 live posts, 6 pages crawled",
+ "finished": "2026-12-28T07:20:23.976089-05:00",
  "job": "collect",
- "local_date": "2026-12-27",
+ "local_date": "2026-12-28",
  "status": "ok",
- "week": "2026-W52"
+ "week": "2026-W53"
 }

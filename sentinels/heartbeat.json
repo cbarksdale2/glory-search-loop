@@ -1,8 +1,8 @@
 {
- "census": "heartbeat: newest report 5.8 days old; ok",
- "finished": "2026-12-27T08:54:41.719870-05:00",
+ "census": "heartbeat: newest report 6.7 days old; ok",
+ "finished": "2026-12-28T07:20:24.347785-05:00",
  "job": "heartbeat",
- "local_date": "2026-12-27",
+ "local_date": "2026-12-28",
  "status": "ok",
- "week": "2026-W52"
+ "week": "2026-W53"
 }
